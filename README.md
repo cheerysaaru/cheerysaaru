@@ -15,12 +15,12 @@
 
 ```ts
 const saarkesh = {
-  role:     "Software Engineer & Full-Stack Developer",
-  based:    "Colombo, Sri Lanka · remote worldwide",
-  builds:   ["websites", "web apps", "online stores", "APIs"],
-  shipsTo:  "production — hosting, DNS, SSL and servers included",
-  sideQuest:["video editing", "graphic design"],
-  openTo:   ["Software Engineer roles (incl. internships)", "freelance projects"],
+  role:      "Software Engineer & Full-Stack Developer",
+  based:     "Colombo, Sri Lanka · remote worldwide",
+  builds:    ["websites", "web apps", "online stores", "APIs"],
+  shipsTo:   "production — hosting, DNS, SSL and servers included",
+  sideQuest: ["video editing", "graphic design"],
+  openTo:    ["Software Engineer roles (incl. internships)", "freelance projects"],
 };
 ```
 
