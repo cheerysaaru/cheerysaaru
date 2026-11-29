@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Synnex Technology: Company website and Laravel 11 API with accounts, enquiries and an admin dashboard. EN · TA · SI.">
+<title>Synnex Technology</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1fae5b" stop-opacity="0.10"/><stop offset="0.55" stop-color="#1fae5b" stop-opacity="0"/></linearGradient></defs>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="599" height="249" rx="22" fill="#ffffff" stroke="#dcdcd6"/>
+<rect x="0.5" y="0.5" width="599" height="249" rx="22" fill="url(#g)"/>
+<text x="32" y="46" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#12884a">01 · FULL-STACK WEB APP</text>
+<text x="568" y="46" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#5f5f5a">synnex-technology.com ↗</text>
+<text x="32" y="90" font-size="30" font-weight="800" letter-spacing="-0.5" fill="#121211">Synnex Technology</text>
+<text x="32" y="126" font-size="17" fill="#5f5f5a">Company website and Laravel 11 API with accounts,</text><text x="32" y="152" font-size="17" fill="#5f5f5a">enquiries and an admin dashboard. EN · TA · SI.</text>
+<rect x="32" y="186" width="64" height="32" rx="16" fill="#efefea" stroke="#dcdcd6"/><text x="64" y="207" text-anchor="middle" font-size="14" font-weight="600" fill="#121211">React</text><rect x="106.0" y="186" width="56" height="32" rx="16" fill="#efefea" stroke="#dcdcd6"/><text x="134" y="207" text-anchor="middle" font-size="14" font-weight="600" fill="#121211">Vite</text><rect x="171.6" y="186" width="106" height="32" rx="16" fill="#efefea" stroke="#dcdcd6"/><text x="225" y="207" text-anchor="middle" font-size="14" font-weight="600" fill="#121211">Laravel 11</text><rect x="287.6" y="186" width="89" height="32" rx="16" fill="#efefea" stroke="#dcdcd6"/><text x="332" y="207" text-anchor="middle" font-size="14" font-weight="600" fill="#121211">REST API</text>
+</g>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Saarkesh — Software Engineer and Full-Stack Developer in Colombo, Sri Lanka">
+<title>Saarkesh — Software Engineer &amp; Full-Stack Developer in Colombo</title>
+<defs>
+<style>
+.sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+.mono { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; font-size: 18px; }
+.fade { opacity: 0; animation: fade .7s ease-out forwards; }
+.d1 { animation-delay: .05s; } .d2 { animation-delay: .25s; } .d3 { animation-delay: .45s; } .d4 { animation-delay: .65s; }
+@keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+</style>
+<radialGradient id="glow" cx="0.82" cy="0.15" r="0.6"><stop offset="0" stop-color="#37d67a" stop-opacity="0.16"/><stop offset="1" stop-color="#37d67a" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#2c2c29" stroke-width="1" opacity="0.55"/></pattern>
+<clipPath id="c0"><rect x="668" y="112" height="28" width="0"><animate attributeName="width" from="0" to="90" begin="0.4s" dur="0.8s" fill="freeze"/></rect></clipPath><clipPath id="c2"><rect x="668" y="172" height="28" width="0"><animate attributeName="width" from="0" to="167" begin="1.9s" dur="0.8s" fill="freeze"/></rect></clipPath><clipPath id="c4"><rect x="668" y="232" height="28" width="0"><animate attributeName="width" from="0" to="178" begin="3.4s" dur="0.8s" fill="freeze"/></rect></clipPath>
+</defs>
+<rect width="1200" height="360" rx="28" fill="#121211"/>
+<rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+<rect width="1200" height="360" rx="28" fill="url(#glow)"/>
+<rect x="0.5" y="0.5" width="1199" height="359" rx="27.5" fill="none" stroke="#2c2c29"/>
+
+<g class="sans">
+  <g class="fade d1"><rect x="64" y="70" width="214" height="34" rx="17" fill="#1b1b19" stroke="#2c2c29"/>
+  <circle cx="86" cy="87" r="5" fill="#37d67a"><animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/></circle>
+  <text x="100" y="93" font-size="16" font-weight="600" fill="#f2f2ee">Available for work</text></g>
+  <text x="62" y="186" font-size="92" font-weight="800" letter-spacing="-3" fill="#f2f2ee" class="fade d2">Saarkesh<tspan fill="#37d67a">.</tspan></text>
+  <text x="66" y="232" font-size="27" font-weight="600" fill="#f2f2ee" class="fade d3">Software Engineer &amp; Full-Stack Developer</text>
+  <text x="66" y="272" font-size="19" fill="#9a9a94" class="fade d4">Colombo, Sri Lanka  ·  saarkcreates.site</text>
+</g>
+
+<g>
+  <rect x="640" y="48" width="520" height="264" rx="16" fill="#0c0c0b" stroke="#2c2c29"/>
+  <circle cx="664" cy="72" r="6" fill="#ff5f57"/><circle cx="684" cy="72" r="6" fill="#febc2e"/><circle cx="704" cy="72" r="6" fill="#28c840"/>
+  <text x="900.0" y="77" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#7c7c76">saarkesh@colombo: ~</text>
+  <line x1="640" y1="94" x2="1160" y2="94" stroke="#262624"/>
+  <g clip-path="url(#c0)"><text x="668" y="132" class="mono"><tspan fill="#37d67a">$</tspan><tspan fill="#f2f2ee"> whoami</tspan></text></g><g opacity="0"><set attributeName="opacity" to="1" begin="1.4s" fill="freeze"/><text x="668" y="162" class="mono" fill="#b9b9b3">saarkesh — software engineer</text></g><g clip-path="url(#c2)"><text x="668" y="192" class="mono"><tspan fill="#37d67a">$</tspan><tspan fill="#f2f2ee"> cat stack.txt</tspan></text></g><g opacity="0"><set attributeName="opacity" to="1" begin="2.9s" fill="freeze"/><text x="668" y="222" class="mono" fill="#b9b9b3">react · next.js · laravel · node.js</text></g><g clip-path="url(#c4)"><text x="668" y="252" class="mono"><tspan fill="#37d67a">$</tspan><tspan fill="#f2f2ee"> ./status --now</tspan></text></g><g opacity="0"><set attributeName="opacity" to="1" begin="4.4s" fill="freeze"/><circle cx="674" cy="276" r="5" fill="#37d67a"><animate attributeName="opacity" values="1;0.35;1" dur="1.6s" begin="4.7s" repeatCount="indefinite"/></circle><text x="688" y="282" class="mono" fill="#37d67a">open to SE roles &amp; freelance</text></g><g opacity="0"><set attributeName="opacity" to="1" begin="4.9s" fill="freeze"/><text x="668" y="312" class="mono" fill="#37d67a">$</text><rect x="686" y="295" width="11" height="21" fill="#f2f2ee"><animate attributeName="opacity" values="1;0;1" dur="1s" begin="4.9s" repeatCount="indefinite"/></rect></g>
+</g>
+</svg>

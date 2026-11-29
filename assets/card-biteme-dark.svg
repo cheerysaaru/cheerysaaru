@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="BiteMe Food &amp; Products: Restaurant and online store with a cart and WhatsApp checkout.">
+<title>BiteMe Food &amp; Products</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#37d67a" stop-opacity="0.10"/><stop offset="0.55" stop-color="#37d67a" stop-opacity="0"/></linearGradient></defs>
+<g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="599" height="249" rx="22" fill="#1b1b19" stroke="#2c2c29"/>
+<rect x="0.5" y="0.5" width="599" height="249" rx="22" fill="url(#g)"/>
+<text x="32" y="46" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" letter-spacing="1.5" fill="#37d67a">04 · E-COMMERCE</text>
+<text x="568" y="46" text-anchor="end" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13" fill="#9a9a94">bitemefoods.site ↗</text>
+<text x="32" y="90" font-size="30" font-weight="800" letter-spacing="-0.5" fill="#f2f2ee">BiteMe Food &amp; Products</text>
+<text x="32" y="126" font-size="17" fill="#9a9a94">Restaurant and online store with a cart and</text><text x="32" y="152" font-size="17" fill="#9a9a94">WhatsApp checkout.</text>
+<rect x="32" y="186" width="106" height="32" rx="16" fill="#242422" stroke="#2c2c29"/><text x="85" y="207" text-anchor="middle" font-size="14" font-weight="600" fill="#f2f2ee">E-commerce</text><rect x="148.0" y="186" width="56" height="32" rx="16" fill="#242422" stroke="#2c2c29"/><text x="176" y="207" text-anchor="middle" font-size="14" font-weight="600" fill="#f2f2ee">Cart</text><rect x="213.6" y="186" width="165" height="32" rx="16" fill="#242422" stroke="#2c2c29"/><text x="296" y="207" text-anchor="middle" font-size="14" font-weight="600" fill="#f2f2ee">WhatsApp ordering</text>
+</g>
+</svg>
